@@ -1,0 +1,22 @@
+industry,default_rate_appalachian,default_rate_non_appalachian,default_rate_all,loans_appalachian,loans_non_appalachian,loans_all
+Accommodation & Food Services,0.1906,0.1924,0.1922,593,4105,4698
+Admin & Support Services,0.1044,0.146,0.1409,249,1753,2002
+Agriculture,0.1667,0.1031,0.1203,36,97,133
+Arts & Recreation,0.1855,0.1992,0.1972,124,738,862
+Construction,0.1505,0.1611,0.1596,598,3513,4111
+Educational Services,0.1935,0.1847,0.1854,31,379,410
+Finance & Insurance,0.2157,0.1677,0.1722,51,495,546
+Health Care,0.0878,0.0913,0.0909,262,2257,2519
+Information,0.0952,0.1245,0.1222,42,490,532
+Management of Companies,0.0,0.2222,0.1667,3,9,12
+Manufacturing,0.15,0.1335,0.1357,440,2898,3338
+Mining & Oil/Gas,0.0,0.1333,0.0769,22,30,52
+Other Services,0.1519,0.1672,0.1655,362,3009,3371
+Professional Services,0.1149,0.1285,0.1275,235,3105,3340
+Real Estate & Rental,0.2,0.1717,0.1741,60,658,718
+Retail Trade,0.208,0.1886,0.1912,750,4709,5459
+Transportation & Warehousing,0.1128,0.1247,0.1229,390,2278,2668
+Unknown,0.2069,0.1989,0.2,87,533,620
+Utilities,0.1667,0.0556,0.0833,6,18,24
+Wholesale Trade,0.1429,0.1519,0.151,154,1369,1523
+Grand Total,0.1564,0.1567,0.1567,4495,32443,36938
