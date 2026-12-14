@@ -4,7 +4,7 @@
 
 **Short answer:** *when* a loan was made mattered far more than *where* or *to whom*. Loans approved just before the 2008 recession charged off at about 28%, compared with 5–8% for loans made after FY2010. Appalachian Ohio's loans performed the same as the rest of the state.
 
-📓 [Notebook](notebooks/sba_appalachia_loans.ipynb) · 📊 Dashboard: *add the Tableau Public link here* · 📗 [Excel check](excel/excel_check.xlsx)
+📓 [Notebook](notebooks/sba_appalachia_loans.ipynb) · 📊 [Tableau dashboard](https://public.tableau.com/app/profile/cooper.schagel/viz/OhioSBA7aLoanOutcomesFY2000-2015/OhioSBALoanOutcomes) · 📗 [Excel check](excel/excel_check.xlsx)
 
 ---
 
